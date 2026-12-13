@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dceeff">
+  <title>A Little Birthday for Wellsky ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="sky-decor decor-one">✦</div>
+  <div class="sky-decor decor-two">✧</div>
+  <div class="floating-clover clover-one">☘</div>
+  <div class="floating-clover clover-two">🍀</div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span>☘</span> little birthday garden</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#card">Birthday</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">Letter</a>
+      <a href="#guestbook" class="mail-nav" aria-label="Kirim surat">
+        ✉ <span class="mail-nav-text">Send a letter</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero section" id="home">
+
+      <div class="hero-copy">
+        <p class="eyebrow">A tiny celebration made with love</p>
+
+        <h1>Happy 16th<br><span>Birthday, Wellsky!</span></h1>
+
+        <p class="hero-text">
+          Hari ini, dunia punya satu alasan lagi untuk merayakan seseorang yang istimewa: dirimu sendiri. ♡
+        </p>
+
+        <a class="button" href="#card">Buka kejutan kecil <span>→</span></a>
+
+        <div class="hero-note">13 December · your special day</div>
+      </div>
+
+      <div class="hero-art" aria-label="Ilustrasi kelinci">
+
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+
+        <div class="bunny">
+          <span class="ear ear-left"></span>
+          <span class="ear ear-right"></span>
+
+          <span class="bunny-face">
+            <i class="eye eye-left"></i>
+            <i class="eye eye-right"></i>
+            <i class="blush blush-left"></i>
+            <i class="blush blush-right"></i>
+            <i class="nose"></i>
+            <i class="mouth"></i>
+          </span>
+
+          <span class="bunny-body"></span>
+        </div>
+
+        <div class="ground"></div>
+
+        <div class="flower flower-one"><span></span></div>
+        <div class="flower flower-two"><span></span></div>
+        <div class="flower flower-three"><span></span></div>
+
+      </div>
+    </section>
+
+    <!-- BIRTHDAY CARD -->
+    <section class="section summary" id="card">
+
+      <p class="eyebrow">A little reminder</p>
+
+      <h2>Hari ini tentang <span>kamu.</span></h2>
+
+      <div class="birthday-card">
+
+        <div class="card-stamp">13<br><small>DEC</small></div>
+        <div class="card-clover">☘</div>
+
+        <p class="script">dear Wellsky,</p>
+
+        <h3>Selamat ulang tahun ke-16!</h3>
+
+        <p>
+          Semoga hari-harimu dipenuhi hal-hal baik, hati yang tenang,
+          orang-orang tulus, dan alasan kecil untuk tersenyum.
+        </p>
+
+        <p class="wish-line">Semoga bahagia selamanya. ♡</p>
+
+        <div class="card-bottom">with love, from you to you ✿</div>
+
+      </div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section class="section date-section">
+
+      <p class="eyebrow">Save this little date</p>
+
+      <h2>One special day <span>in December</span></h2>
+
+      <div class="calendar">
+
+        <div class="calendar-head">
+          <span>DECEMBER</span>
+          <span>✦ 2026 ✦</span>
+        </div>
+
+        <div class="calendar-grid calendar-days">
+          <span>SUN</span>
+          <span>MON</span>
+          <span>TUE</span>
+          <span>WED</span>
+          <span>THU</span>
+          <span>FRI</span>
+          <span>SAT</span>
+        </div>
+
+        <div class="calendar-grid calendar-dates" id="calendarDates"></div>
+
+        <p class="calendar-caption">
+          A little star was born on this day. <span>♡</span>
+        </p>
+
+      </div>
+    </section>
+
+    <!-- BIRTHDAY CAKE -->
+    <section class="section wish-section">
+
+      <p class="eyebrow">Make a little wish</p>
+
+      <h2>Blow the <span>candles!</span></h2>
+
+      <p class="section-intro">
+        Ketuk lilinnya, lalu titipkan satu harapan baik untuk tahun barumu.
+      </p>
+
+      <div class="cake-area">
+
+        <div class="candle-row">
+          <button class="candle" aria-label="Matikan lilin 1">
+            <span class="flame"></span>
+          </button>
+
+          <button class="candle" aria-label="Matikan lilin 2">
+            <span class="flame"></span>
+          </button>
+
+          <button class="candle" aria-label="Matikan lilin 3">
+            <span class="flame"></span>
+          </button>
+        </div>
+
+        <div class="cake-top"></div>
+
+        <div class="cake-body">
+          <span>16</span>
+        </div>
+
+        <div class="cake-plate"></div>
+
+      </div>
+
+      <p class="wish-message" id="wishMessage">
+        Make a wish, birthday star! ✨
+      </p>
+
+      <button class="button button-light" id="relightButton">
+        Nyalakan lilin lagi
+      </button>
+
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="section memories-section" id="memories">
+
+      <p class="eyebrow">Little pieces of life</p>
+
+      <h2>Memories & <span>happy things</span></h2>
+
+      <p class="section-intro">
+        Tempat kecil untuk menyimpan momen yang ingin kamu ingat.
+      </p>
+
+      <div class="polaroid-grid">
+
+        <article class="polaroid tilt-left1">
+          <img src="WhatsApp Image 2026-12-12 at 20.35.14.jpeg" alt="Kenangan pertama">
+          <p>simply myself</p>
+        </article>
+
+        <article class="polaroid tilt-right">
+          <img src="WhatsApp Image 2026-12-12 at 20.35.28 (1).jpeg" alt="Kenangan kedua">
+          <p>not in the mood</p>
+        </article>
+
+        <article class="polaroid tilt-left">
+          <img src="WhatsApp Image 2026-12-12 at 20.35.28.jpeg" alt="Kenangan ketiga">
+          <p></p>bunny bestie
+        </article>
+
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section class="section music-section">
+
+      <p class="eyebrow">A song for today</p>
+
+      <h2>Press play, <span>and enjoy.</span></h2>
+
+      <div class="music-card">
+
+        <div class="album-art">
+          <span>♪</span>
+          <div>little<br>soundtrack</div>
+        </div>
+
+        <div class="music-info">
+
+          <p class="music-label">YOUR FAVORITE SONG</p>
+
+          <h3>Hanya Untukmu</h3>
+
+          <p>Ten 2 Five</p>
+<audio id="birthdayMusic" controls autoplay preload="auto">
+    <source src="Ten2Five - Hanya Untukmu (Official Audio Lyric) (1).mp3" type="audio/mpeg">
+</audio>
+          <small>
+            “Hanya Untukmu” — a little song with a deeper meaning. Perhaps Wellsky has always believed in loving only one thing wholeheartedly, whether it's a dream, a feeling, or someone who quietly holds a place in his heart. Some stories are better left unspoken. ♡
+          </small>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="section letter-section" id="letter">
+
+      <p class="eyebrow">A letter from you, to you</p>
+
+      <h2>Dear <span>Wellsky...</span></h2>
+
+      <div class="letter">
+
+        <div class="letter-flower">☘</div>
+
+        <p class="script">To my 16 year old self,</p>
+
+        <p>Selamat ulang tahun ke 16, Wellsky!</p>
+
+        <p>
+          Terima kasih sudah sampai sejauh ini. Semoga di usia yang baru,
+          kamu semakin berani mencoba, semakin percaya pada kemampuan diri
+          sendiri, dan tidak lupa menikmati setiap proses kecil yang sedang
+          kamu jalani.
+        </p>
+
+        <p>
+          Semoga hal-hal baik selalu menemukan jalan menuju hidupmu.
+          Semoga kamu dikelilingi ketulusan, diberi kesehatan, ketenangan,
+          kesempatan untuk tumbuh, dan banyak alasan untuk bahagia.
+        </p>
+
+        <p>
+          Kalau suatu hari terasa berat, ingat bahwa kamu masih punya
+          banyak kesempatan untuk memulai lagi. Tidak harus sempurna,
+          cukup terus bertumbuh dengan caramu sendiri.
+        </p>
+
+        <p class="wish-line">
+          Selamat ulang tahun. Semoga bahagia selamanya. ♡
+        </p>
+
+        <p class="letter-sign">
+          with love,<br>
+          <b>Wellsky</b> ☘
+        </p>
+
+      </div>
+    </section>
+
+    <!-- BIRTHDAY GUESTBOOK -->
+   
+<!-- BIRTHDAY GUESTBOOK -->
+<section class="section reply-section" id="guestbook">
+
+  <p class="eyebrow">A little something from you</p>
+
+  <h2>A letter <span>for me ♡</span></h2>
+
+  <p class="section-intro">
+    Tinggalkan pesan kecil untuk ulang tahunku.
+    Aku akan senang sekali membaca setiap surat yang kamu kirim!
+  </p>
+
+  <form
+    class="guestbook-form"
+    action="https://docs.google.com/forms/d/e/1FAIpQLSe0BNOcb1AZpOYkX3RUPpTI_X4slvDbFT2Qvtiby6p0Gqi8Yg/formResponse"
+    method="POST"
+    target="hidden_google_form"
+  >
+
+    <label for="senderName">Your name</label>
+
+    <input
+      type="text"
+      id="senderName"
+      name="entry.1435629934"
+      placeholder="Your name or Anonymous..."
+      maxlength="100"
+      required
+    >
+
+    <label for="senderMessage">Your birthday message</label>
+
+    <textarea
+      id="senderMessage"
+      name="entry.1805182457"
+      placeholder="Write something sweet for me..."
+      rows="6"
+      maxlength="3000"
+      required
+    ></textarea>
+
+    <button class="button guestbook-submit" type="submit">
+      Send your letter ♡
+    </button>
+
+    <p class="form-note">
+      Every little message means a lot to me. Thank you! ☘
+    </p>
+
+  </form>
+
+  <!-- Hidden Google Forms -->
+  <iframe
+    name="hidden_google_form"
+    id="hiddenGoogleForm"
+    class="hidden-frame"
+    title="Google Forms submission"
+  ></iframe>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-clover">☘</div>
+
+    <p>Made with a little love for Wellsky</p>
+
+    <span>13 · 12 · 2026</span>
+
+    <p class="footer-small">
+      may your days be soft, bright, and full of clovers ♡
+    </p>
+
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">
+    ↑
+  </button>
+
+</body>
+</html>
